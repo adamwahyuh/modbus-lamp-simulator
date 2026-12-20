@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+.vs/
+.vscode/
+*.user
+simulator.config.json
